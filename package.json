@@ -1,0 +1,38 @@
+{
+  "name": "@epheos/canvas-signer",
+  "version": "1.0.0",
+  "description": "Zero-dependency HTML5 Canvas Vector Signature Capture, SVG/PNG Exporter, and Cryptographic Stamping Verification Engine.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "signature-pad",
+    "digital-signature",
+    "canvas-signature",
+    "vector-signature",
+    "svg-export",
+    "document-signing",
+    "cryptographic-stamping",
+    "epheos"
+  ],
+  "author": "Epheos",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.7"
+  }
+}
