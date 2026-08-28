@@ -29,6 +29,14 @@
   ],
   "author": "Epheos",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Epheos-LTD/open-canvas-signer.git"
+  },
+  "homepage": "https://github.com/Epheos-LTD/open-canvas-signer#readme",
+  "bugs": {
+    "url": "https://github.com/Epheos-LTD/open-canvas-signer/issues"
+  },
   "devDependencies": {
     "tsup": "^8.4.0",
     "tsx": "^4.19.3",

@@ -6,7 +6,7 @@ We welcome contributions, stroke smoothing improvements, and exporter enhancemen
 
 1. Clone and install dependencies:
    ```bash
-   git clone https://github.com/epheos/open-canvas-signer.git
+   git clone https://github.com/Epheos-LTD/open-canvas-signer.git
    cd open-canvas-signer
    npm install
    ```
